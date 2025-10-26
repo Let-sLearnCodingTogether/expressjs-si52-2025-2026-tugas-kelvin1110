@@ -1,4 +1,7 @@
+import { compare } from "bcrypt";
 import userModel from "../models/userModel.js"
+import { hash } from "../utils/hashUtils.js";
+
 
 export const register = async (req, res) => {
     try {
